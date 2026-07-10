@@ -1,0 +1,373 @@
+{
+  "success": true,
+  "message": "",
+  "storeDetail": {
+    "id": 61,
+    "name": "Subway gulberg",
+    "myepos_enabled": null,
+    "show_menu_images ": false,
+    "kds_enabled ": false,
+    "park_enable": false,
+    "order_lord_enabled": false,
+    "enable_fbr": false,
+    "offer_delivery": false,
+    "get_customers": false,
+    "offer_collection": false,
+    "description": null,
+    "min_order": 0,
+    "customer_id": null,
+    "terminal_count": 0,
+    "webAddress": null,
+    "prep_time": 0,
+    "user_can_discount": false,
+    "staff_discount": 0,
+    "delivery_radius": 0,
+    "telephone": null,
+    "trial_expired": false,
+    "enable_external_delivery": false,
+    "addresses": [
+      {
+        "id": 0,
+        "address": "Gulberg",
+        "contactNumber": "03345678909",
+        "email": "subway.gulberg@gmail.com",
+        "country": {
+          "id": 1,
+          "name": "Pakistan"
+        },
+        "countryId": null,
+        "state": {
+          "id": 2,
+          "name": "Punjab"
+        },
+        "stateId": null,
+        "city": {
+          "id": 2,
+          "name": "Lahore"
+        },
+        "storeId": null,
+        "cityId": null,
+        "entityId": null,
+        "entityType": 0,
+        "tenantId": null,
+        "latitude": 0,
+        "longitude": 0
+      }
+    ],
+    "taxes": [
+      {
+        "id": 1,
+        "code": "TD-00001",
+        "name": "FBR",
+        "percentage": 0,
+        "description": "FBR Sales Tax",
+        "type": 1,
+        "recoverableType": 1,
+        "taxRule": {
+          "id": 1,
+          "code": "FBR",
+          "name": "FBR",
+          "startDate": "2023-12-15T00:00:00",
+          "endDate": "2024-08-31T00:00:00",
+          "taxRuleDetails": [
+            {
+              "id": 3,
+              "code": "30",
+              "taxId": 1,
+              "taxName": "FBR",
+              "order": 3,
+              "criteria": 1,
+              "rule": "10+20",
+              "taxRuleId": 1,
+              "tenantId": "417a0f3a-5e05-7ee0-94bd-00e462ee6e8f",
+              "percentageRate": 20
+            },
+            {
+              "id": 7,
+              "code": "40",
+              "taxId": 3,
+              "taxName": "Withholding",
+              "order": 0,
+              "criteria": 1,
+              "rule": "10+20",
+              "taxRuleId": 1,
+              "tenantId": "417a0f3a-5e05-7ee0-94bd-00e462ee6e8f",
+              "percentageRate": 1
+            },
+            {
+              "id": 1,
+              "code": "10",
+              "taxId": 5,
+              "taxName": "PRATax12%",
+              "order": 1,
+              "criteria": 0,
+              "rule": "-",
+              "taxRuleId": 1,
+              "tenantId": "417a0f3a-5e05-7ee0-94bd-00e462ee6e8f",
+              "percentageRate": 15
+            },
+            {
+              "id": 2,
+              "code": "20",
+              "taxId": 8,
+              "taxName": "PRATax5%",
+              "order": 2,
+              "criteria": 0,
+              "rule": "-",
+              "taxRuleId": 1,
+              "tenantId": "417a0f3a-5e05-7ee0-94bd-00e462ee6e8f",
+              "percentageRate": 5
+            }
+          ]
+        },
+        "taxRates": [
+          {
+            "id": 1,
+            "percentageRate": 20
+          }
+        ]
+      },
+      {
+        "id": 62,
+        "code": "T-000020-X",
+        "name": "Updated tax",
+        "percentage": 0,
+        "description": "",
+        "type": 1,
+        "recoverableType": 2,
+        "taxRule": null,
+        "taxRates": [
+          {
+            "id": 59,
+            "percentageRate": 30
+          }
+        ]
+      }
+    ],
+    "payment_methods": [
+      {
+        "id": 1,
+        "code": null,
+        "name": "Cash 1",
+        "description": "Cash",
+        "position": "1st",
+        "orderSources": [
+          {
+            "orderSource": 1,
+            "orderSourceName": null
+          },
+          {
+            "orderSource": 4,
+            "orderSourceName": null
+          }
+        ],
+        "externalId": "PM-00001 ~ MyWays",
+        "orderSourceName": null,
+        "tenantId": null,
+        "type": 1,
+        "chargesPercentage": 0,
+        "chargesValue": 0,
+        "locationType": 1,
+        "taxApply": 0,
+        "chargeApply": 0,
+        "paymentMethodTaxes": [],
+        "paymentMethodRegions": [],
+        "paymentMethodClusters": [],
+        "paymentMethodStores": [
+          {
+            "storeId": 1,
+            "store": null
+          },
+          {
+            "storeId": 2,
+            "store": null
+          },
+          {
+            "storeId": 3,
+            "store": null
+          },
+          {
+            "storeId": 4,
+            "store": null
+          },
+          {
+            "storeId": 5,
+            "store": null
+          },
+          {
+            "storeId": 6,
+            "store": null
+          },
+          {
+            "storeId": 7,
+            "store": null
+          },
+          {
+            "storeId": 8,
+            "store": null
+          },
+          {
+            "storeId": 9,
+            "store": null
+          },
+          {
+            "storeId": 10,
+            "store": null
+          },
+          {
+            "storeId": 64,
+            "store": null
+          },
+          {
+            "storeId": 66,
+            "store": null
+          },
+          {
+            "storeId": 61,
+            "store": null
+          }
+        ],
+        "dafault": false
+      },
+      {
+        "id": 26,
+        "code": "PAY-000017-M",
+        "name": "UBL",
+        "description": "",
+        "position": "9",
+        "orderSources": [
+          {
+            "orderSource": 1,
+            "orderSourceName": null
+          },
+          {
+            "orderSource": 2,
+            "orderSourceName": null
+          },
+          {
+            "orderSource": 3,
+            "orderSourceName": null
+          }
+        ],
+        "externalId": null,
+        "orderSourceName": null,
+        "tenantId": null,
+        "type": 2,
+        "chargesPercentage": 0,
+        "chargesValue": 0,
+        "locationType": 1,
+        "taxApply": 1,
+        "chargeApply": 0,
+        "paymentMethodTaxes": [
+          {
+            "taxId": 1,
+            "tax": null,
+            "taxRate": 40,
+            "taxApply": 1,
+            "taxRateValue": 0
+          }
+        ],
+        "paymentMethodRegions": [
+          {
+            "regionId": 1,
+            "region": null
+          }
+        ],
+        "paymentMethodClusters": [],
+        "paymentMethodStores": [
+          {
+            "storeId": 61,
+            "store": null
+          }
+        ],
+        "dafault": false
+      }
+    ],
+    "enable_dms": true,
+    "online_ordering": true,
+    "price_exclusive_tax": true,
+    "discount_exclusive_tax": false,
+    "vat_number": null,
+    "vat_registration_no": null,
+    "offer_table_service": null,
+    "store_type_id": "FineDinning",
+    "no_of_tables": null,
+    "users": [
+      {
+        "userId": "507a0f3a-89de-b3f0-df55-ad11812274f8",
+        "company_id": "417a0f3a-5e05-7ee0-94bd-00e462ee6e8f",
+        "name": "Elif",
+        "email": "elif.myways@gmail.com",
+        "pin_number": 1234,
+        "store_id": 61,
+        "disable": true,
+        "role": "Store Owner"
+      },
+      {
+        "userId": "83e10f3a-4db7-06b6-9db7-014ba6fee11a",
+        "company_id": "417a0f3a-5e05-7ee0-94bd-00e462ee6e8f",
+        "name": "saif",
+        "email": "dummy@email.com",
+        "pin_number": 4210,
+        "store_id": 61,
+        "disable": true,
+        "role": "Rider"
+      }
+    ],
+    "halal": false,
+    "currency": null,
+    "time_zone": null,
+    "country_code": null,
+    "terminal_subscription": null,
+    "language": null,
+    "company_name_legal": null,
+    "terminal_subscription_ends_at": null,
+    "culture": null,
+    "vat_no": null,
+    "plan_subscription_ends_at": null,
+    "enabled": true,
+    "created_at": "0001-01-01T00:00:00",
+    "updated_at": null,
+    "orderSource": 0,
+    "note_values": [],
+    "delivery_charges": 0,
+    "tenantId": "417a0f3a-5e05-7ee0-94bd-00e462ee6e8f",
+    "terminals": {
+      "id": 3,
+      "name": "Gulberg terminal",
+      "description": null,
+      "autoLogTime": 0,
+      "declareTender": false,
+      "macAddress": "74843C1E-87D2-47FD-93AD-06FB9A46D08D",
+      "lastSync": "0001-01-01T00:00:00",
+      "terminalCode": "093874503655",
+      "storeId": 61,
+      "storeName": "Subway gulberg"
+    },
+    "reciept": {
+      "no_of_reciept": 1,
+      "message": "",
+      "show_tax": true,
+      "duplicate_kitchen": true,
+      "remove_cashier_name": true,
+      "customer_logo_id": null,
+      "store_logo": true,
+      "store_logo_image": "{\"thumbnail\":\"MyWays-RKKZZQLHL.png\",\"medium\":\"MyWays-TSC5EXBJN.png\",\"original\":\"MyWays-QEHEZVI8I.png\",\"small\":\"MyWays-0URBUV96A.png\"}",
+      "show_receipt": true,
+      "show_receipt_name": "test",
+      "show_store": true,
+      "store_name": "subway",
+      "cashier_name": false,
+      "duplicate_print": false,
+      "print_on_parked": false,
+      "show_discount": true,
+      "show_tax_calculations": false,
+      "show_vat": true,
+      "show_paid_by": true,
+      "show_store_address": true,
+      "show_postal_code": true,
+      "show_web_address": true,
+      "webaddress": "www.subway.com"
+    }
+  }
+}

@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@font-face {
+  font-family: 'Lance Sans';
+  src: url('./Lance-Sans-Regular.woff') format('woff');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gotha Pro';
+  src: url('./GothaProReg.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gotha Pro';
+  src: url('./GothaProBol.woff') format('woff');
+  font-weight: bold;
+  font-style: normal;
+}
+
+html,
+body,
+#root {
+  font-family: 'Inter', 'Gotha Pro', sans-serif;
+}
+
+.shift-hours-container {
+  height: 7.5rem;
+  display: flex;
+  overflow-x: scroll;
+}
+
+.shift-hours-item {
+  text-align: left;
+  width: 9.375rem;
+  flex-shrink: 0;
+  height: 6.25rem;
+  background: #f2f5f7 0% 0% no-repeat padding-box;
+}
+
+.rbc-event-content {
+  text-align: center !important;
+  padding: 0.1875rem 0.3125rem;
+  font-weight: 800;
+}
+
+.rbc-event-label {
+  font-weight: 800;
+}
+
+.rbc-btn-group {
+  display: none !important;
+}
+
+.shift-dayview-child {
+  left: 5% !important;
+}
+
+.ag-popup-editor .ag-ltr .ag-popup-child {
+  z-index: 0;
+}
+
+.rbc-toolbar {
+  width: 100% !important;
+  background-color: #f5f5f5 !important;
+}
+.rbc-header {
+  height: 1.25rem !important;
+  position: sticky;
+  background-color: #f5f5f5;
+  min-width: '130px' !important;
+}
+
+.rbc-time-header {
+  position: fixed;
+  z-index: 10;
+  justify-content: space-between;
+  display: flex;
+  overflow: auto;
+  margin-top: -6px !important;
+  max-width: 85%;
+  width: 77vw !important;
+  max-height: 1.25rem;
+}
+
+.rbc-toolbar-label {
+  width: 77vw;
+  margin-top: 1rem;
+  position: absolute;
+  background-color: #f5f5f5 !important;
+  z-index: 100;
+}
+
+.rbc-time-view {
+  position: relative;
+  top: 15px;
+  overflow: hidden;
+}
+
+.rbc-time-view-resources {
+  position: relative;
+  top: 15px;
+  overflow: hidden;
+}
+
+.tree-header {
+  position: sticky;
+  top: 0px;
+  background: white !important;
+  padding-bottom: 5px;
+}
+
+// Deals Container
+.deals-container {
+  background: transparent;
+  border-radius: 0;
+  overflow: visible;
+  width: 100%;
+  border: none;
+  box-shadow: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+.single-deal {
+  max-width: 350px;
+  min-width: 170px;
+  width: fit-content;
+  height: 160px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  padding: 24px;
+  border-radius: 12px;
+  margin: 6px;
+  border: 1px solid #e2e8f0;
+  font-size: 1rem;
+  font-weight: 600;
+  position: relative;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+.single-deal > * {
+  width: 100%;
+}
+.single-deal.active {
+  border-color: #2e76be;
+  box-shadow: 0 0 0 1px rgba(46, 118, 190, 0.2);
+}
+.single-deal:hover {
+  cursor: pointer;
+  border-color: #2e76be;
+}
+.items-scroll::-webkit-scrollbar {
+  height: 0px;
+}
+.items-scroll::-webkit-scrollbar-track {
+  background-color: #ebebeb;
+  -webkit-border-radius: 10px;
+  border-radius: 10px;
+}
+
+.items-scroll::-webkit-scrollbar-thumb {
+  -webkit-border-radius: 10px;
+  border-radius: 10px;
+  background: #6d6d6d;
+}
+
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+/* ===== Global Scrollbar Styles ===== */
+* {
+  scrollbar-width: thin; /* For Firefox */
+  scrollbar-color: #888 #f1f1f1; /* thumb color | track color */
+}
+
+/* For Chrome, Edge, and Safari */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #f1f1f1; /* track color */
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #888; /* thumb color */
+  border-radius: 10px;
+  border: 2px solid #f1f1f1; /* space around thumb */
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #555; /* darker on hover */
+}

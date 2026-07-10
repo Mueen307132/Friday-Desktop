@@ -1,0 +1,16 @@
+export const CONNECTION = 'connection';
+export const ON_NEW_ORDER = 'on-new-order';
+export const ON_ORDER_STATUS_UPDATE = 'on-order-status-update';
+export const ON_PARK_ORDER_STATUS_UPDATE = 'on-park-order-status-update';
+export const ORDER_EMIT_TO_KDS = 'order-emit-to-kds';
+export const REFRESH_KDS_ORDERS = 'refresh-kds-orders';
+export const UPDATE_CLIENT_CART = 'update-client-cart';
+export const EMIT_CART_TO_CDS = 'emit-cart-to-cds';
+export const ORDER_COMPLETE = 'order-complete';
+export const ORDER_COMPLETE_CDS = 'order-complete-cds';
+export const UPDATE_PROD_STATUS = 'on-product-status-update';
+export const SHIFT_CLOSED = 'shift-Closes';
+export const CLOSE_SHIFT = 'close-shift';
+export const BUMP_ALL = 'update-multiple-orders';
+export const CANCEL_ORDERS = 'on-cancel-order';
+export const Waiter_ORDER_PREPARE_BELL_RING = 'orderPrepareBellRing';

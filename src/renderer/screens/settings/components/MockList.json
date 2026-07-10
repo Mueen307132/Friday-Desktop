@@ -1,0 +1,26 @@
+[
+  {
+    "id": 25,
+    "name": "T-200",
+    "description": "ITG-00001",
+    "itemGroupId": 1,
+    "itemGroupName": null,
+    "tenantId": "78e8103a-b5fa-5b39-68d1-2b42a5059b1d",
+    "categories": [
+    ],
+    "stores": [
+    ]
+  },
+  {
+    "id": 21,
+    "name": "T-3500",
+    "description": "ITG-00001",
+    "itemGroupId": "1",
+    "itemGroupName": null,
+    "tenantId": "78e8103a-b5fa-5b39-68d1-2b42a5059b1d",
+    "externalId": "string",
+    "categories": [
+    ],
+    "stores": []
+  }
+]

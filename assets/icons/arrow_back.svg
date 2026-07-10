@@ -1,0 +1,13 @@
+<svg id="arrow_back" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <g id="Group_873" data-name="Group 873">
+    <rect id="Rectangle_585" data-name="Rectangle 585" width="48" height="48" rx="24" fill="none"/>
+  </g>
+  <g id="arrow" transform="translate(10 11.49)">
+    <g id="Group_882" data-name="Group 882" transform="translate(0 0)">
+      <path id="Path_350" data-name="Path 350" d="M24.49,0H0V24.49H24.49Z" fill="none"/>
+    </g>
+    <g id="Group_883" data-name="Group 883" transform="translate(6.123 2.041)">
+      <path id="Path_351" data-name="Path 351" d="M12.01,18.6,10.2,20.408,0,10.2,10.2,0,12.01,1.806l-8.4,8.4Z" fill="#2e2e2e" stroke="#2e2e2e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>
